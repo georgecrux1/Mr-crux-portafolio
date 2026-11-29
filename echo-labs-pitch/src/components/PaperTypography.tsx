@@ -22,7 +22,7 @@ export const PaperText: React.FC<{
   return (
     <div style={{display: 'flex', justifyContent: 'center', perspective: 900, fontFamily: font, fontWeight: weight, fontSize: size, lineHeight: 1, letterSpacing: spacing, ...style}}>
       {text.split('').map((ch, i) => {
-        const p = spring({frame: f - delay - i * stagger, fps, config: {damping: 12, stiffness: 120, mass: 0.7}});
+        const p = spring({frame: Math.round(f - delay - i * stagger), fps, config: {damping: 12, stiffness: 120, mass: 0.7}});
         return (
           <span
             key={i}
