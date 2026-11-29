@@ -35,7 +35,6 @@ export const EchoWordmark: React.FC<{size?: number; color?: string; delay?: numb
   const o = interpolate(f - delay, [0, 12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
     <div style={{display: 'flex', alignItems: 'center', gap: size * 0.2, opacity: o}}>
-      <EchoMark size={size * 1.25} delay={delay} />
       <div
         style={{
           fontFamily: fonts.display,

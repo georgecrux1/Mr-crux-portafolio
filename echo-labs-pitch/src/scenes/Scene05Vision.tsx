@@ -4,7 +4,6 @@ import {fonts, paper} from '../theme';
 import {Camera, Layer} from '../components/CameraMovement';
 import {paperShadow} from '../components/Paper';
 import {MiniPerson, usePop} from '../components/PaperBuildings';
-import {EchoMark} from '../components/EchoLogo';
 import {clamp01} from './helpers';
 
 const proj = (lon: number, lat: number): [number, number] => [((lon + 180) / 360) * 1920, ((80 - lat) / 140) * 940 + 70];
@@ -64,9 +63,7 @@ export const Scene05Vision: React.FC = () => {
             })}
           </svg>
           {/* hub */}
-          <div style={{position: 'absolute', left: hx - 40, top: hy - 40, transform: `scale(${1 + 0.08 * Math.sin(f / 6)})`}}>
-            <EchoMark size={80} delay={0} />
-          </div>
+          <div style={{position: 'absolute', left: hx - 16, top: hy - 16, width: 32, height: 32, borderRadius: '50%', background: paper.orange, border: `5px solid ${paper.cream}`, filter: paperShadow(2), transform: `scale(${1 + 0.12 * Math.sin(f / 6)})`}} />
           {/* mini tiendas recibiendo clientes en cada destino */}
           {DEST.map((d, i) => <MiniShop key={i} at={proj(...d.p)} delay={d.d + 40} i={i} />)}
         </Layer>
