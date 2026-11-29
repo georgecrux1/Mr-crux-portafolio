@@ -72,6 +72,11 @@ Estilo "papercraft stop-motion", versión gratis, basada en `echo-labs-pitch/STY
 - Paleta: burdeos #7A1F2B, ámbar #E8A33D, teal #1F5C63, crema #F3E9D8, tinta #1E1A17.
 - Tipografía: Archivo Black (títulos) e Inter 700 (subtítulos), con la palabra que suena en burdeos.
 - Letras que se despliegan con spring, etiquetas que caen y se balancean, temblor stop-motion, grano, viñeta.
+- Cifras (`big`) en burdeos con canto de papel crema y contador.
+- Escena de utilería de papel en código (gratis), campo `scene`: `cerebro` (engranajes, noticia), `bombilla` (dato), `reloj` (tiempo/hábitos), `lista` (cómo lidiar), `mito` (signos de pregunta), `notas` (por defecto). Si falta, se elige por `tag`/tipo.
+- Transición inicial `trans`: `fold` (página que se dobla) o `torn` (papel rasgado). Si falta, se alternan solas.
+- Sonido: efectos de papel generados (rasgado, doblez, tarjeta que cae) y música generada (pizzicato + celesta que crece con percusión), al ~16 % bajo la voz. Sin música comercial.
+- NO usar escenas de IA (Higgsfield/Kling) salvo que el usuario lo pida: el motor es gratis por decisión del usuario (29/11/2026).
 
 ```
 cd tdah-contenido && node render_papel.js <dia>/papel.json <dia>/out
