@@ -60,3 +60,9 @@ Formato: fecha — tema — link
 - Error viral, según jugadores: glitch que bloquea partidas guardadas (consejo: slot de respaldo) — fuente: VGTimes (noticias)
 - Según jugadores: un loro que habla revela un dinero escondido — fuente: GameRiv
 - Según jugadores: base secreta de investigación alienígena — fuente: GameRiv
+
+## 2026-11-29 (voz gratuita Piper)
+- Huevo de pascua: pintura y máscara de jade de Undead Nightmare en un garaje de Rialto Islands (hallazgo de Synth Potato) — fuente: VGTimes
+- Ventas estimadas: 53 millones de copias en la primera semana (no oficial) — fuente: VGTimes
+- Ranking: top 5 secretos de la primera semana (formato nuevo) — fuentes: historial propio
+- Encuesta: un climatólogo propone meter el cambio climático en GTA — fuente: Apollo News
