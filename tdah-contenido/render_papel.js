@@ -4,6 +4,7 @@
 //   big (número que sube), bigSuffix, subs:[...], list:[...], vs:[["MITO","…"],["REALIDAD","…"]],
 //   sync:["palabra", ...] (cada elemento del contenido aparece cuando la voz dice esa palabra), cta, credit,
 //   scene: reloj|cerebro|bombilla|notas|lista|mito (utilería de papel; si falta se elige por tag/tipo),
+//   bg: imagen de fondo IA (ruta relativa al JSON; ver ESTILO_IA.md), reemplaza cielo/colinas/utilería,
 //   trans: fold|torn (transición inicial; si falta se alternan por orden) }
 // Subtítulos: tiempos por palabra estimados por longitud (o reales si el post trae words:[{w,s,e}] en ms).
 const { chromium } = require('playwright');
@@ -69,7 +70,8 @@ for (const p of posts) {
     const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
     await page.goto('file://' + path.join(DIR, 'papel.html'));
     await page.evaluate(() => document.fonts.ready);
-    await page.evaluate(() => Promise.all([...document.images].map(i => i.decode())));
+    await page.evaluate(() => Promise.all([...document.images].filter(i => i.getAttribute("src")).map(i => i.decode())));
+    if (p.bg) { const f = path.resolve(path.dirname(jsonPath), p.bg); await page.evaluate(u => new Promise((ok, ko) => { const i = document.getElementById('bgimg'); i.onload = ok; i.onerror = () => ko(new Error('bg no carga')); i.src = u; }), 'data:image/' + (f.endsWith('.png') ? 'png' : 'jpeg') + ';base64,' + fs.readFileSync(f).toString('base64')); }
     await page.evaluate(c => window.build(c), p);
     const sfx = (await page.evaluate(() => window.__sfx || [])).filter(e => e.t < p.duration - 400);
     if (previewArg) {
