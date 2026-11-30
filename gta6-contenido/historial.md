@@ -66,3 +66,9 @@ Formato: fecha — tema — link
 - Ventas estimadas: 53 millones de copias en la primera semana (no oficial) — fuente: VGTimes
 - Ranking: top 5 secretos de la primera semana (formato nuevo) — fuentes: historial propio
 - Encuesta: un climatólogo propone meter el cambio climático en GTA — fuente: Apollo News
+
+## 2026-11-30 (voz clonada Chatterbox, referencia_profunda)
+- Oficial: parche 1.003.000; vuelven la lluvia y los huracanes, arregla bloqueos de la historia (~1,2 GB PS5, ~2,3 GB Xbox) — fuentes: Vice, Notebookcheck
+- Error arreglado: ropa que desaparecía del armario e intereses del banco que no llegaban — fuente: Vice (notas del parche)
+- Según medios: la banda sonora, número 1 del Billboard 200 con 80 M de reproducciones — fuente: NewsNow
+- Colaboración: tema de Vice City para Discord — fuente: NewsNow

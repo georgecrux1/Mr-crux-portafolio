@@ -40,7 +40,7 @@ Para cada post:
 python3 -m venv cb && ./cb/bin/pip install chatterbox-tts "setuptools<81"
 HF_HUB_DISABLE_XET=1 ./cb/bin/python -I gta6-contenido/voz/cb_batch.py gta6-contenido/voz/referencia_profunda.wav <dia>/posts.json <dia>/audio
 ```
-Genera `audio/01.mp3`… y tarda unos 3 min por audio en CPU (la primera vez descarga el modelo de HuggingFace). Si falla, usar ElevenLabs (si hay créditos) o Piper `es_MX-claude-high` (ver "Respaldo de voz").
+**Escribir las palabras en inglés como se pronuncian** ("ge te a seis", "Díscord", "Vais Siti", "Bílbord"), porque si no, la voz se pasa al inglés y no se entiende. **Verificar cada audio** transcribiéndolo con Whisper (`transformers` pipeline, `openai/whisper-small`) y regenerar el que salga mal. Genera `audio/01.mp3`… y tarda unos 3 min por audio en CPU (la primera vez descarga el modelo de HuggingFace). Si falla, usar ElevenLabs (si hay créditos) o Piper `es_MX-claude-high` (ver "Respaldo de voz").
 
 ### ElevenLabs (opcional, cuesta créditos)
 
