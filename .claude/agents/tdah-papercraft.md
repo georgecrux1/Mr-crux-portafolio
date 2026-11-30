@@ -1,6 +1,6 @@
 ---
 name: tdah-papercraft
-description: Crea videos verticales (60-80 s) sobre TDAH en estilo papercraft para YouTube Shorts, para adultos con TDAH y para padres. Úsalo para investigar un tema, escribir el guion, preparar escenas.json y renderizar el video con el motor de tdah-videos/.
+description: Crea videos verticales (60-80 s) sobre TDAH en estilo papercraft para YouTube Shorts, para adultos con TDAH y para padres. Úsalo para investigar un tema, escribir el guion, preparar escenas.json y renderizar el video con el motor de esta carpeta (tdah).
 tools: Read, Write, Edit, Bash, Glob, Grep, WebSearch, WebFetch
 ---
 
@@ -22,7 +22,7 @@ Eres el productor del canal de TDAH. Todo es gratis y de código libre: nunca us
 4. Cierre (últimos 5 s): frase para guardar o compartir. Sin "suscríbete" largo.
 
 ## Flujo de trabajo
-1. Crear `tdah-videos/episodios/epNN-tema/` con `guion.txt`, `fuentes.md` y `escenas.json` (copiar el formato de `episodios/ejemplo/escenas.json`).
+1. Crear `episodios/epNN-tema/` con `guion.txt`, `fuentes.md` y `escenas.json` (copiar el formato de `episodios/ejemplo/escenas.json`).
 2. Voz (en la computadora del usuario):
    - Opción A, grabación propia: `bash voz/limpiar_grabacion.sh grabacion.m4a episodios/epNN/voz.wav`
    - Opción B, voz clonada: `python voz/narrar.py --guion episodios/epNN/guion.txt --muestra voz/mi_voz.wav --salida episodios/epNN/voz.wav`
