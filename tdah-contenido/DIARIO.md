@@ -46,10 +46,10 @@ Reglas:
 
 ## 3. Voz
 
-- **Principal desde el 26/11/2026: voz clonada GRATIS con Chatterbox Multilingual** (Resemble AI, licencia MIT, corre en CPU, unos 50 s por audio). Referencia: `voz/referencia_voz.wav` (16 s de "Voz gruesa Jorge"; si el usuario manda su voz real, reemplazar este archivo).
+- **Principal desde el 26/11/2026: voz clonada GRATIS con Chatterbox Multilingual** (Resemble AI, licencia MIT, corre en CPU, unos 50 s por audio). Referencia: `voz/referencia_voz.wav` (16 s de "Voz gruesa Jorge"). El usuario mandó su voz real el 30/11/2026, pero NO está en el repo (privacidad): usarla solo si el usuario la deja en un lugar acordado. **Con emoción:** usar `EXAG=0.75 CFG=0.35` y escribir guiones con exclamaciones y preguntas ("¡Ojo con esto!", "¿Sabías esto?", "¡Falso!").
   ```
   python3 -m venv cb && ./cb/bin/pip install chatterbox-tts "setuptools<81"
-  HF_HUB_DISABLE_XET=1 ./cb/bin/python -I tdah-contenido/voz/cb_batch.py tdah-contenido/voz/referencia_voz.wav <dia>/papel.json <dia>/audio
+  HF_HUB_DISABLE_XET=1 EXAG=0.75 CFG=0.35 ./cb/bin/python -I tdah-contenido/voz/cb_batch.py tdah-contenido/voz/referencia_voz.wav <dia>/papel.json <dia>/audio
   ```
   Genera `audio/01.mp3`…`04.mp3` a partir del campo `script` de cada post. La primera vez descarga los modelos de HuggingFace (el entorno ya tiene permitidos huggingface.co y sus CDN). Escribir los números en letras dentro de `script`.
 - Si Chatterbox falla, usar ElevenLabs (si hay créditos) o Piper (abajo).
