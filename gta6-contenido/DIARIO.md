@@ -33,7 +33,16 @@ Para cada post:
 - Campos del JSON: ver el encabezado de `render_dia.js`. El título va en 2–6 palabras, en el arreglo `head`. Si un título lleva un espacio que no se debe partir, usar `&nbsp;`.
 - Crédito: `Video original: @autor · Página de fans no afiliada`, o el crédito de Rockstar si es material oficial.
 
-## 3. Voz (ElevenLabs)
+## 3. Voz
+
+**Principal desde el 30/11/2026: voz clonada gratis con Chatterbox**, a partir de `gta6-contenido/voz/referencia_profunda.wav` (voz "profunda" que dio el usuario). Cada post del JSON necesita un campo `script` con el texto exacto de la voz, con los números en letras.
+```
+python3 -m venv cb && ./cb/bin/pip install chatterbox-tts "setuptools<81"
+HF_HUB_DISABLE_XET=1 ./cb/bin/python -I gta6-contenido/voz/cb_batch.py gta6-contenido/voz/referencia_profunda.wav <dia>/posts.json <dia>/audio
+```
+Genera `audio/01.mp3`… y tarda unos 3 min por audio en CPU (la primera vez descarga el modelo de HuggingFace). Si falla, usar ElevenLabs (si hay créditos) o Piper `es_MX-claude-high` (ver "Respaldo de voz").
+
+### ElevenLabs (opcional, cuesta créditos)
 
 - `creative_generate_speech` con `voice_id` = `ow6VFT4afzoaAR90VHXT` (GEORGE CRUX), `model_id` = `eleven_v4`, **`generations_count` = 1**, `flow_id` = `emfgcbvF3LntWvnlzqSB`.
 - Se puede iniciar un tag de emoción, por ejemplo `[excited]` o `[curious]`.
