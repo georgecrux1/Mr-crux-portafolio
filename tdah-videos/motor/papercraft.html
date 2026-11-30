@@ -74,6 +74,10 @@ function pieza(dibujarForma, relleno, borde = 12) {
   sombra(true); dibujarForma(); ctx.fillStyle = '#fbf8f1'; ctx.fill();
   sombra(false); ctx.lineWidth = borde; ctx.strokeStyle = '#fbf8f1'; ctx.lineJoin = 'round'; ctx.stroke();
   dibujarForma(); ctx.fillStyle = relleno; ctx.fill();
+  if (window.trama) { // textura de papel sobre la pieza
+    ctx.save(); ctx.clip(); ctx.globalCompositeOperation = 'overlay'; ctx.globalAlpha = 0.5;
+    ctx.fillStyle = window.trama; ctx.fillRect(-2000, -2000, 4000, 4000); ctx.restore();
+  }
   ctx.restore();
 }
 
@@ -94,7 +98,9 @@ function dibujarPersonaje(t, esc) {
   const giro = (rnd(s) - 0.5) * 0.03;
   ctx.save(); ctx.translate(cx, cy + bob); ctx.rotate(giro);
   const img = imgs.personaje;
-  if (img) {
+  if (D.personaje === 'cruz') {
+    ctx.scale(0.95, 0.95); dibujarCrux(s, esc.pose || 'habla');
+  } else if (img) {
     const alto = 900, ancho = img.width * alto / img.height;
     // contorno blanco de recorte: la imagen repetida alrededor
     ctx.save(); sombra(true, 1.2); ctx.drawImage(img, -ancho / 2, -alto / 2, ancho, alto); ctx.restore();
@@ -181,7 +187,11 @@ function dibujarSubtitulo(t) {
 window.preparar = async (datos, base) => {
   D = datos;
   papel = crearPapel(D.fondo || '#e9dcc4');
-  if (D.personaje) imgs.personaje = await cargarImagen(base + D.personaje);
+  const tc = document.createElement('canvas'); tc.width = tc.height = 256; const tg = tc.getContext('2d');
+  const ti = tg.createImageData(256, 256);
+  for (let i = 0; i < ti.data.length; i += 4) { const v = 128 + (Math.random() - 0.5) * 60; ti.data[i] = ti.data[i + 1] = ti.data[i + 2] = v; ti.data[i + 3] = 255; }
+  tg.putImageData(ti, 0, 0); window.trama = ctx.createPattern(tc, 'repeat');
+  if (D.personaje && D.personaje !== 'cruz') imgs.personaje = await cargarImagen(base + D.personaje);
   return true;
 };
 
@@ -196,4 +206,5 @@ window.dibujar = (t) => {
   dibujarSubtitulo(t);
 };
 </script>
+<script src="personaje-cruz.js"></script>
 </body></html>

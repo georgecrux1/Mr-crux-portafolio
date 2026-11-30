@@ -2,7 +2,7 @@
   "fps": 30,
   "duracion": 12,
   "fondo": "#e9dcc4",
-  "personaje": null,
+  "personaje": "cruz",
   "audio": "voz.wav",
   "escenas": [
     {
@@ -10,17 +10,17 @@
       "titulo": "¿Procrastinas o es TDAH?",
       "pose": "habla",
       "pegatinas": [
-        { "texto": "Dopamina", "x": 230, "y": 760, "giro": -0.15, "color": "#ee6c4d" },
-        { "texto": "Tareas aburridas", "x": 790, "y": 700, "giro": 0.12, "color": "#3d8b6e" }
+        { "texto": "Dopamina", "x": 190, "y": 1000, "giro": -0.15, "color": "#ee6c4d" },
+        { "texto": "Tareas aburridas", "x": 850, "y": 1180, "giro": 0.12, "color": "#3d8b6e" }
       ]
     },
     {
       "inicio": 6, "fin": 12,
       "titulo": "Truco: empieza 2 minutos",
+      "pose": "explica",
       "colorTitulo": "#90c2e7",
-      "pose": "habla",
       "pegatinas": [
-        { "texto": "Solo 2 min", "x": 270, "y": 800, "giro": 0.1, "color": "#d1495b" }
+        { "texto": "Solo 2 min", "x": 210, "y": 1050, "giro": 0.1, "color": "#d1495b" }
       ]
     }
   ],
