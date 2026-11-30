@@ -1,0 +1,10 @@
+{
+  "name": "tdah-papercraft",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prueba": "node motor/render.mjs episodios/ejemplo --prueba",
+    "render": "node motor/render.mjs"
+  },
+  "dependencies": { "playwright": "^1.48.0" }
+}

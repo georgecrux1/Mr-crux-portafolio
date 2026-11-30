@@ -1,0 +1,34 @@
+{
+  "fps": 30,
+  "duracion": 12,
+  "fondo": "#e9dcc4",
+  "personaje": null,
+  "audio": "voz.wav",
+  "escenas": [
+    {
+      "inicio": 0, "fin": 6,
+      "titulo": "¿Procrastinas o es TDAH?",
+      "pose": "habla",
+      "pegatinas": [
+        { "texto": "Dopamina", "x": 230, "y": 760, "giro": -0.15, "color": "#ee6c4d" },
+        { "texto": "Tareas aburridas", "x": 790, "y": 700, "giro": 0.12, "color": "#3d8b6e" }
+      ]
+    },
+    {
+      "inicio": 6, "fin": 12,
+      "titulo": "Truco: empieza 2 minutos",
+      "colorTitulo": "#90c2e7",
+      "pose": "habla",
+      "pegatinas": [
+        { "texto": "Solo 2 min", "x": 270, "y": 800, "giro": 0.1, "color": "#d1495b" }
+      ]
+    }
+  ],
+  "subtitulos": [
+    { "inicio": 0.2, "fin": 3, "texto": "No eres flojo, tu cerebro busca dopamina",
+      "palabras": [{"inicio":0.2},{"inicio":0.5},{"inicio":0.9},{"inicio":1.2},{"inicio":1.6},{"inicio":2.1},{"inicio":2.5}] },
+    { "inicio": 3, "fin": 6, "texto": "Por eso las tareas aburridas cuestan el doble" },
+    { "inicio": 6, "fin": 9, "texto": "Prueba esto: comprométete solo a dos minutos" },
+    { "inicio": 9, "fin": 12, "texto": "Empezar es lo difícil, seguir es más fácil" }
+  ]
+}
