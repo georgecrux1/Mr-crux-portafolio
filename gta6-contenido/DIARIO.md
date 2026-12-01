@@ -76,12 +76,18 @@ Revisar con Read el `_ultimo_frame.png` de cada post: que no haya texto encimado
 - Horarios: 12:30 pm y 7:00 pm hora Colombia. Antes de programar, revisar con `vidiq_social_post_list` qué días ya tienen 2 Shorts y usar el primer día que tenga hueco (nunca más de 2 por día).
 - Límite del plan gratis de vidIQ: 3 subidas a YouTube al día (se reinicia a las 3:00 am Colombia).
 
+## 7. Subir a TikTok (autorizado por el usuario 1/12/2026, NO preguntar)
+
+- Cuenta conectada en vidIQ: **"George sin suerte"** (`_000mzMgMQkgX4vMsqqwHlinAxtmPafWfYgg`).
+- Los **4 posts del día**, a las 7:00 am, 12:30 pm, 6:00 pm y 9:00 pm hora Colombia (las horas que ya pasaron, al día siguiente).
+- Elecciones del usuario: `privacyLevel` PUBLIC_TO_EVERYONE, `allowComment` true, `musicUsageConfirmed` true (la aceptó), `isAiGenerated` true (voz clonada).
+- Flujo: el mismo `uploadId` de vidiq_video_upload sirve para YouTube y TikTok → draft_create con texto corto + 5 hashtags (#fyp, sin #Shorts) → publish.
+
 ## Qué NO hacer
 
 - No usar el logo oficial ni arte de Rockstar en las plantillas.
 - No inventar huevos de pascua.
 - No usar música comercial.
-- No publicar nada directamente en TikTok.
 
 ## Respaldo de voz
 Si ElevenLabs no tiene créditos, usar Piper (voz es-carlfm-x-low) con length-scale 0.9: piper-tts en un venv más el modelo de GitHub rhasspy/piper, release v0.0.2. Avisar al usuario que es una voz gratuita.
