@@ -72,3 +72,9 @@ Formato: fecha — tema — link
 - Error arreglado: ropa que desaparecía del armario e intereses del banco que no llegaban — fuente: Vice (notas del parche)
 - Según medios: la banda sonora, número 1 del Billboard 200 con 80 M de reproducciones — fuente: NewsNow
 - Colaboración: tema de Vice City para Discord — fuente: NewsNow
+
+## 2026-12-01 (voz clonada Chatterbox; TikTok y YouTube vía vidIQ)
+- Según jugadores: truco de primera persona con el teléfono (oneboyler y OrangeGuy) — fuente: FandomWire
+- Secreto: misión del Pie Grande (Skunk Ape) en los pantanos al sur de Hamlet — fuentes: Dread Central, VGC
+- Según Digital Trends: el parche de 117 arreglos bajó la calidad gráfica en consolas — fuente: Digital Trends
+- Encuesta: ¿Jason o Lucia? — comunidad

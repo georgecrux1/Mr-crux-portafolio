@@ -74,7 +74,7 @@ Revisar con Read el `_ultimo_frame.png` de cada post: que no haya texto encimado
 - El usuario autorizó programar sin pedir confirmación cada vez.
 - **Regla del usuario (1/12/2026): solo 2 Shorts por día en YouTube.** De los 4 posts, subir los 2 mejores; los otros 2 se entregan solo para TikTok (no se acumulan).
 - Horarios: 12:30 pm y 7:00 pm hora Colombia. Antes de programar, revisar con `vidiq_social_post_list` qué días ya tienen 2 Shorts y usar el primer día que tenga hueco (nunca más de 2 por día).
-- Límite del plan gratis de vidIQ: 3 subidas a YouTube al día (se reinicia a las 3:00 am Colombia).
+- Límite del plan gratis de vidIQ: 3 subidas a YouTube al día (se reinicia a las 3:00 am Colombia). El video se sube al publicar, no a la hora programada: si el cupo del día se acabó, dejar el borrador y programarlo con `send_later` a las 3:15 am del día siguiente.
 
 ## 7. Subir a TikTok (autorizado por el usuario 1/12/2026, NO preguntar)
 
