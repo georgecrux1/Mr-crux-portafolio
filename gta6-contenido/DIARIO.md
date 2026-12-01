@@ -68,6 +68,13 @@ Revisar con Read el `_ultimo_frame.png` de cada post: que no haya texto encimado
   - Hora sugerida para publicarlo (7:00 am, 12:30 pm, 6:00 pm o 9:00 pm).
 - Agregar a `historial.md` la fecha y los 4 temas con sus links. Hacer commit y push a la rama `ccr-3d8e766c-12ml39`.
 
+## 6. Subir a YouTube Shorts (autorizado por el usuario, NO preguntar)
+
+- Canal **Trefiker Media** (`UCGGrN2doO_L8-9Cns9-_gjQ`) vía vidIQ: `vidiq_video_upload` → `vidiq_social_post_draft_create` (título ≤100, descripción con hashtags y "Canal de fans, no afiliado a Rockstar Games", categoryId 20, `privacyStatus` public + `publishAt`) → `vidiq_social_post_publish`.
+- El usuario autorizó programar sin pedir confirmación cada vez.
+- **Límite del plan gratis de vidIQ: 3 subidas a YouTube al día** (se reinicia a medianoche de Pacífico = 3:00 am Colombia). Programar máximo 3 por día; el 4.º se deja en borrador y se programa con `send_later` después del reinicio.
+- Horarios: 12:30 pm y 7:00 pm hora Colombia, sin repetir hora con Shorts ya programados.
+
 ## Qué NO hacer
 
 - No usar el logo oficial ni arte de Rockstar en las plantillas.
