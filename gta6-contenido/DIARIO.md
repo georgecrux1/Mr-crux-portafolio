@@ -72,8 +72,9 @@ Revisar con Read el `_ultimo_frame.png` de cada post: que no haya texto encimado
 
 - Canal **Trefiker Media** (`UCGGrN2doO_L8-9Cns9-_gjQ`) vía vidIQ: `vidiq_video_upload` → `vidiq_social_post_draft_create` (título ≤100, descripción con hashtags y "Canal de fans, no afiliado a Rockstar Games", categoryId 20, `privacyStatus` public + `publishAt`) → `vidiq_social_post_publish`.
 - El usuario autorizó programar sin pedir confirmación cada vez.
-- **Límite del plan gratis de vidIQ: 3 subidas a YouTube al día** (se reinicia a medianoche de Pacífico = 3:00 am Colombia). Programar máximo 3 por día; el 4.º se deja en borrador y se programa con `send_later` después del reinicio.
-- Horarios: 12:30 pm y 7:00 pm hora Colombia, sin repetir hora con Shorts ya programados.
+- **Regla del usuario (1/12/2026): solo 2 Shorts por día en YouTube.** De los 4 posts, subir los 2 mejores; los otros 2 se entregan solo para TikTok (no se acumulan).
+- Horarios: 12:30 pm y 7:00 pm hora Colombia. Antes de programar, revisar con `vidiq_social_post_list` qué días ya tienen 2 Shorts y usar el primer día que tenga hueco (nunca más de 2 por día).
+- Límite del plan gratis de vidIQ: 3 subidas a YouTube al día (se reinicia a las 3:00 am Colombia).
 
 ## Qué NO hacer
 
