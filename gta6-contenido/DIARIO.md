@@ -1,4 +1,4 @@
-# Rutina diaria — 4 posts de GTA 6 para @elradardelseis
+# Rutina diaria — 4 posts de GTA 6 para @georgecrux1
 
 Página faceless de fans de GTA 6 en español (Colombia/Latam). Se entregan 4 posts nuevos al día, a las 12:30 pm hora Colombia.
 
